@@ -1,0 +1,10 @@
+# For scripts/generate_demo_overlays.py (works today, no data link needed)
+numpy
+Pillow
+
+# Additionally required by scripts/convert_weather_data.py, once real
+# GFS (GRIB2) / WRF-D1 / WRF-D2 (NetCDF wrfout) files are available:
+xarray
+cfgrib
+netCDF4
+matplotlib

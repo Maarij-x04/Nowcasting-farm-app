@@ -1,0 +1,1712 @@
+{
+  "generated_by": "generate_demo_overlays.py (SYNTHETIC DEMO DATA \u2014 not real GFS/WRF output)",
+  "domain": {
+    "south": 29.3,
+    "west": 69.5,
+    "north": 32.6,
+    "east": 75.8
+  },
+  "models": [
+    "gfs",
+    "wrf_d1",
+    "wrf_d2"
+  ],
+  "parameters": [
+    "t_surface",
+    "t2m",
+    "wind_surface",
+    "wind2m",
+    "cloud_cover"
+  ],
+  "forecastHours": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    36,
+    48
+  ],
+  "layers": [
+    {
+      "model": "gfs",
+      "parameter": "t_surface",
+      "forecastHour": 0,
+      "image": "/weather/gfs/t_surface/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t_surface",
+      "forecastHour": 6,
+      "image": "/weather/gfs/t_surface/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t_surface",
+      "forecastHour": 12,
+      "image": "/weather/gfs/t_surface/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t_surface",
+      "forecastHour": 18,
+      "image": "/weather/gfs/t_surface/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t_surface",
+      "forecastHour": 24,
+      "image": "/weather/gfs/t_surface/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t_surface",
+      "forecastHour": 36,
+      "image": "/weather/gfs/t_surface/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t_surface",
+      "forecastHour": 48,
+      "image": "/weather/gfs/t_surface/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t2m",
+      "forecastHour": 0,
+      "image": "/weather/gfs/t2m/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t2m",
+      "forecastHour": 6,
+      "image": "/weather/gfs/t2m/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t2m",
+      "forecastHour": 12,
+      "image": "/weather/gfs/t2m/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t2m",
+      "forecastHour": 18,
+      "image": "/weather/gfs/t2m/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t2m",
+      "forecastHour": 24,
+      "image": "/weather/gfs/t2m/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t2m",
+      "forecastHour": 36,
+      "image": "/weather/gfs/t2m/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "t2m",
+      "forecastHour": 48,
+      "image": "/weather/gfs/t2m/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind_surface",
+      "forecastHour": 0,
+      "image": "/weather/gfs/wind_surface/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind_surface",
+      "forecastHour": 6,
+      "image": "/weather/gfs/wind_surface/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind_surface",
+      "forecastHour": 12,
+      "image": "/weather/gfs/wind_surface/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind_surface",
+      "forecastHour": 18,
+      "image": "/weather/gfs/wind_surface/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind_surface",
+      "forecastHour": 24,
+      "image": "/weather/gfs/wind_surface/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind_surface",
+      "forecastHour": 36,
+      "image": "/weather/gfs/wind_surface/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind_surface",
+      "forecastHour": 48,
+      "image": "/weather/gfs/wind_surface/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind2m",
+      "forecastHour": 0,
+      "image": "/weather/gfs/wind2m/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind2m",
+      "forecastHour": 6,
+      "image": "/weather/gfs/wind2m/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind2m",
+      "forecastHour": 12,
+      "image": "/weather/gfs/wind2m/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind2m",
+      "forecastHour": 18,
+      "image": "/weather/gfs/wind2m/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind2m",
+      "forecastHour": 24,
+      "image": "/weather/gfs/wind2m/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind2m",
+      "forecastHour": 36,
+      "image": "/weather/gfs/wind2m/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "wind2m",
+      "forecastHour": 48,
+      "image": "/weather/gfs/wind2m/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "cloud_cover",
+      "forecastHour": 0,
+      "image": "/weather/gfs/cloud_cover/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "cloud_cover",
+      "forecastHour": 6,
+      "image": "/weather/gfs/cloud_cover/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "cloud_cover",
+      "forecastHour": 12,
+      "image": "/weather/gfs/cloud_cover/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "cloud_cover",
+      "forecastHour": 18,
+      "image": "/weather/gfs/cloud_cover/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "cloud_cover",
+      "forecastHour": 24,
+      "image": "/weather/gfs/cloud_cover/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "cloud_cover",
+      "forecastHour": 36,
+      "image": "/weather/gfs/cloud_cover/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "gfs",
+      "parameter": "cloud_cover",
+      "forecastHour": 48,
+      "image": "/weather/gfs/cloud_cover/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t_surface",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d1/t_surface/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t_surface",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d1/t_surface/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t_surface",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d1/t_surface/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t_surface",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d1/t_surface/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t_surface",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d1/t_surface/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t_surface",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d1/t_surface/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t_surface",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d1/t_surface/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t2m",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d1/t2m/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t2m",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d1/t2m/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t2m",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d1/t2m/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t2m",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d1/t2m/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t2m",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d1/t2m/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t2m",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d1/t2m/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "t2m",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d1/t2m/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind_surface",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d1/wind_surface/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind_surface",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d1/wind_surface/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind_surface",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d1/wind_surface/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind_surface",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d1/wind_surface/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind_surface",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d1/wind_surface/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind_surface",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d1/wind_surface/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind_surface",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d1/wind_surface/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind2m",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d1/wind2m/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind2m",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d1/wind2m/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind2m",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d1/wind2m/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind2m",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d1/wind2m/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind2m",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d1/wind2m/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind2m",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d1/wind2m/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "wind2m",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d1/wind2m/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "cloud_cover",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d1/cloud_cover/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "cloud_cover",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d1/cloud_cover/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "cloud_cover",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d1/cloud_cover/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "cloud_cover",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d1/cloud_cover/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "cloud_cover",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d1/cloud_cover/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "cloud_cover",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d1/cloud_cover/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d1",
+      "parameter": "cloud_cover",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d1/cloud_cover/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t_surface",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d2/t_surface/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t_surface",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d2/t_surface/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t_surface",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d2/t_surface/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t_surface",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d2/t_surface/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t_surface",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d2/t_surface/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t_surface",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d2/t_surface/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t_surface",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d2/t_surface/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t2m",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d2/t2m/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t2m",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d2/t2m/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t2m",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d2/t2m/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t2m",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d2/t2m/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t2m",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d2/t2m/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t2m",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d2/t2m/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "t2m",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d2/t2m/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind_surface",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d2/wind_surface/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind_surface",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d2/wind_surface/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind_surface",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d2/wind_surface/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind_surface",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d2/wind_surface/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind_surface",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d2/wind_surface/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind_surface",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d2/wind_surface/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind_surface",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d2/wind_surface/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind2m",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d2/wind2m/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind2m",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d2/wind2m/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind2m",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d2/wind2m/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind2m",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d2/wind2m/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind2m",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d2/wind2m/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind2m",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d2/wind2m/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "wind2m",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d2/wind2m/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "cloud_cover",
+      "forecastHour": 0,
+      "image": "/weather/wrf_d2/cloud_cover/f000.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "cloud_cover",
+      "forecastHour": 6,
+      "image": "/weather/wrf_d2/cloud_cover/f006.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "cloud_cover",
+      "forecastHour": 12,
+      "image": "/weather/wrf_d2/cloud_cover/f012.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "cloud_cover",
+      "forecastHour": 18,
+      "image": "/weather/wrf_d2/cloud_cover/f018.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "cloud_cover",
+      "forecastHour": 24,
+      "image": "/weather/wrf_d2/cloud_cover/f024.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "cloud_cover",
+      "forecastHour": 36,
+      "image": "/weather/wrf_d2/cloud_cover/f036.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    },
+    {
+      "model": "wrf_d2",
+      "parameter": "cloud_cover",
+      "forecastHour": 48,
+      "image": "/weather/wrf_d2/cloud_cover/f048.png",
+      "bounds": [
+        [
+          29.3,
+          69.5
+        ],
+        [
+          32.6,
+          75.8
+        ]
+      ]
+    }
+  ]
+}
